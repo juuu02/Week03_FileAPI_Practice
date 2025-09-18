@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Week03_FileAPI_Practice_2/Week03_FileAPI_Practice_2.vcxproj" Id="ef91405a-5ea3-41ca-82fe-94c343bb0e53" />
+</Solution>
